@@ -3,6 +3,7 @@
 Projeto Integrador AV3 — Disciplina: Desenvolvimento Dinâmico
 Aplicação web com **front-end em TypeScript**, **API REST em Node.js + TypeScript (Express)** e banco de dados **MySQL**.
 
+Integrantes : Heverton Fortunato, Igor Ribeiro, Lácio Machado, Maria Eduarda Alexandria e Queiza Sâmylle.
 ---
 
 ## 1. Sobre o produto
