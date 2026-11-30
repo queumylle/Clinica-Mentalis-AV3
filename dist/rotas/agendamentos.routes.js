@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.agendamentosRoutes = void 0;
+const express_1 = require("express");
+const agendamentos_controller_1 = require("../controladores/agendamentos.controller");
+const auth_1 = require("../middlewares/auth");
+const perfis_1 = require("../utilitarios/perfis");
+exports.agendamentosRoutes = (0, express_1.Router)();
+exports.agendamentosRoutes.use(auth_1.autenticado, (0, auth_1.permitirPerfis)(perfis_1.ADMIN, perfis_1.ATENDENTE, perfis_1.PSICOLOGO));
+exports.agendamentosRoutes.get("/", agendamentos_controller_1.listar);
+exports.agendamentosRoutes.post("/", agendamentos_controller_1.cadastrar);
+exports.agendamentosRoutes.patch("/:id", agendamentos_controller_1.atualizarStatus);

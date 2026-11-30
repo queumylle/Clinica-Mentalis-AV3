@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.contextosRoutes = exports.perfisRoutes = void 0;
+const express_1 = require("express");
+const catalogos_controller_1 = require("../controladores/catalogos.controller");
+const auth_1 = require("../middlewares/auth");
+exports.perfisRoutes = (0, express_1.Router)();
+exports.contextosRoutes = (0, express_1.Router)();
+exports.perfisRoutes.get("/", auth_1.autenticado, catalogos_controller_1.perfis);
+exports.contextosRoutes.get("/", auth_1.autenticado, catalogos_controller_1.contextos);

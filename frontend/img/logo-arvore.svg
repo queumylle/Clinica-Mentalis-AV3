@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Árvore">
+    <g stroke="#8a6a4d" stroke-width="2.6" stroke-linecap="round" fill="none">
+        <path d="M24 45 C24 36 23 31 24 24"/>
+        <path d="M24 33 C20 30 15 27 11 21"/>
+        <path d="M24 28 C28 24 33 21 37 15"/>
+        <path d="M24 38 C28 36 32 34 36 30"/>
+        <path d="M24 24 C24 19 24 14 24 9"/>
+    </g>
+    <g fill="#2c5f36">
+        <ellipse cx="10" cy="19" rx="5" ry="3" transform="rotate(-35 10 19)"/>
+        <ellipse cx="38" cy="13" rx="5" ry="3" transform="rotate(35 38 13)"/>
+        <ellipse cx="24" cy="7" rx="3.2" ry="5"/>
+        <ellipse cx="37" cy="29" rx="5" ry="3" transform="rotate(30 37 29)"/>
+        <ellipse cx="16" cy="25" rx="3.5" ry="2.2" transform="rotate(-20 16 25)"/>
+        <ellipse cx="32" cy="19" rx="3.5" ry="2.2" transform="rotate(25 32 19)"/>
+    </g>
+</svg>

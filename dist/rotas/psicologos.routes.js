@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.psicologosRoutes = void 0;
+const express_1 = require("express");
+const psicologos_controller_1 = require("../controladores/psicologos.controller");
+const auth_1 = require("../middlewares/auth");
+const perfis_1 = require("../utilitarios/perfis");
+exports.psicologosRoutes = (0, express_1.Router)();
+exports.psicologosRoutes.use(auth_1.autenticado);
+exports.psicologosRoutes.get("/", (0, auth_1.permitirPerfis)(perfis_1.ADMIN, perfis_1.ATENDENTE, perfis_1.PSICOLOGO), psicologos_controller_1.listar);
+exports.psicologosRoutes.post("/", (0, auth_1.permitirPerfis)(perfis_1.ADMIN), psicologos_controller_1.cadastrar);
+exports.psicologosRoutes.patch("/:id", (0, auth_1.permitirPerfis)(perfis_1.ADMIN, perfis_1.PSICOLOGO), psicologos_controller_1.atualizar);
+exports.psicologosRoutes.put("/:id/contextos", (0, auth_1.permitirPerfis)(perfis_1.ADMIN, perfis_1.PSICOLOGO), psicologos_controller_1.atualizarContextos);
+exports.psicologosRoutes.get("/:id/contextos", (0, auth_1.permitirPerfis)(perfis_1.ADMIN, perfis_1.PSICOLOGO), psicologos_controller_1.consultarContextos);
