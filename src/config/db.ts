@@ -10,4 +10,3 @@ export const pool = mysql.createPool({
     dateStrings: true,
 });
 
-//No inputs were found in config file 'C:/Users/Mariselma/Documents/Programação Queiza/Trabalho AV3 CELSO/gestaopsicologia-api/frontend/tsconfig.json'. Specified 'include' paths were '["src/**/*.ts"]' and 'exclude' paths were '["C:/Users/Mariselma/Documents/Programação Queiza/Trabalho AV3 CELSO/gestaopsicologia-api/frontend/js"]'.
