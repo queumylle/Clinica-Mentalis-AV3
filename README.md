@@ -1,4 +1,4 @@
-# PsicoGestão — Plataforma de Gestão para Profissionais de Psicologia
+# Gestão Clínica Psico Mentalis — Plataforma de Gestão para Profissionais de Psicologia
 
 Projeto Integrador AV3 — Disciplina: Desenvolvimento Dinâmico
 Aplicação web com **front-end em TypeScript**, **API REST em Node.js + TypeScript (Express)** e banco de dados **MySQL**.
@@ -77,11 +77,11 @@ Node.js 20+, npm e MySQL 8+ em execução.
    DB_PORT=3306
    DB_USER=root
    DB_PASSWORD=sua_senha_do_mysql
-   DB_NAME=psicogestao
+   DB_NAME=psicomentalis
    JWT_SECRET=escreva-uma-frase-longa-unica-e-secreta
    ```
 
-3. **Crie o banco e os dados fictícios.** O script apaga e recria o banco `psicogestao`:
+3. **Crie o banco e os dados fictícios.** O script apaga e recria o banco `psicomentalis`:
    ```bash
    mysql -u root -p < banco/schema.sql
    ```
